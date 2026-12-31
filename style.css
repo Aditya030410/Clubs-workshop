@@ -1,0 +1,28 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    color: darkgoldenrod;
+    background-color: brown;
+    padding: 20px;
+}
+body{
+    text-align: center;
+    background-color: beige;
+    padding: 100px;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+p{
+    padding: 30px;
+    font-size: 30px;
+}
+h2{
+    font-size: 40px;
+    padding: 20px;
+}
+
+img{
+    border-radius: 100px;
+}
